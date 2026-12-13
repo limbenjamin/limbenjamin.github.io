@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>limbenjamin</title><link href="https://limbenjamin.com/" rel="alternate"/><link href="https://limbenjamin.com/feeds/all-en.atom.xml" rel="self"/><id>https://limbenjamin.com/</id><updated>2026-11-03T18:53:00+08:00</updated><entry><title>Diversity as a selection criteria</title><link href="https://limbenjamin.com/articles/diversity-as-a-selection-criteria.html" rel="alternate"/><published>2026-11-03T18:53:00+08:00</published><updated>2026-11-03T18:53:00+08:00</updated><author><name>Benjamin Lim</name></author><id>tag:limbenjamin.com,2026-11-03:/articles/diversity-as-a-selection-criteria.html</id><summary type="html">&lt;p&gt;In response to this trending YouTube video, &lt;a href="https://www.youtube.com/watch?v=svyh6VSHexs"&gt;Why Do Asians Do So Much Better Than Other Races in America?&lt;/a&gt;, I thought it would be good to pen down some of my thoughts. America celebrates diversity but we have no such concept here in Singapore. Are we missing out on something …&lt;/p&gt;</summary><content type="html">&lt;p&gt;In response to this trending YouTube video, &lt;a href="https://www.youtube.com/watch?v=svyh6VSHexs"&gt;Why Do Asians Do So Much Better Than Other Races in America?&lt;/a&gt;, I thought it would be good to pen down some of my thoughts. America celebrates diversity but we have no such concept here in Singapore. Are we missing out on something?   &lt;/p&gt;
+<feed xmlns="http://www.w3.org/2005/Atom"><title>limbenjamin</title><link href="https://limbenjamin.com/" rel="alternate"/><link href="https://limbenjamin.com/feeds/all-en.atom.xml" rel="self"/><id>https://limbenjamin.com/</id><updated>2026-12-13T09:43:00+08:00</updated><entry><title>Cert Collectors vs Huggers</title><link href="https://limbenjamin.com/articles/cert-collectors-vs-huggers.html" rel="alternate"/><published>2026-12-13T09:43:00+08:00</published><updated>2026-12-13T09:43:00+08:00</updated><author><name>Benjamin Lim</name></author><id>tag:limbenjamin.com,2026-12-13:/articles/cert-collectors-vs-huggers.html</id><summary type="html">&lt;p&gt;We are all familiar with the term Cert Collector, being someone who passes lots of certifications which may not be directly relevant to his area of work or does not have the work experience to back up the certification. However, there is another group of folks who I term Cert …&lt;/p&gt;</summary><content type="html">&lt;p&gt;We are all familiar with the term Cert Collector, being someone who passes lots of certifications which may not be directly relevant to his area of work or does not have the work experience to back up the certification. However, there is another group of folks who I term Cert Huggers, as I can't find any well used term for them out there.&lt;/p&gt;
+&lt;h2&gt;Cert Huggers&lt;/h2&gt;
+&lt;p&gt;A cert hugger is someone who passes an exam that they consider to be difficult and then holds on to the certification for as long as possible. When the renewal comes around, they pay the renewal fee and earn enough CPE credits to keep the certification active, usually by attending whatever seminars or webinars happen to be convenient. Even when the cost of renewal increases, they will still pony up the fee. You will find these people in any online discussion about whether to renew the CISSP. Some even boast about the fact that they did their exams in pen and paper, in an era before computer based testing. That shows how long they have been hugging onto their CISSP.&lt;/p&gt;
+&lt;p&gt;Having attended some of these seminars back in the past when my CISSP was still in active standing, I have seen people milling around the registration table well before it opens, waiting to sign in, and it was quite obvious that they were there for the credits and not for the sessions. I cannot read their minds and some of them may well have picked up something useful along the way, but when the goal is the credit and not the content, I doubt that there is much learning happening that day.&lt;/p&gt;
+&lt;p&gt;My CISSP, CREST and some SANS certs have since lapsed. Keeping all of them current costs quite a bit of money that can be channeled to new certs instead. CREST also requires you to retake exams to recertify. While it is a good move to ensure that cert holders actually remain competent, taking the same exam every 3 years does not make sense to me, especially since I am no longer doing pentesting.&lt;/p&gt;
+&lt;h2&gt;Cert Collectors&lt;/h2&gt;
+&lt;p&gt;I admit that I may be seen as a cert collector. I would rather learn something new every year and spend the money on a new exam fee instead of a renewal fee. I believe it takes more effort to pass an exam every year than to sit through a seminar, and I believe that the effort is where the learning happens. I also try to pick certifications that are relevant to my job role. 2 years ago, I did a DevOps certification since I was moving more into a security platform engineering role. This year I did an AI certification, since the entire industry is now leveraging AI in security detection and response.&lt;/p&gt;
+&lt;p&gt;I still keep my expired cerfications on my resume, while clearly stating that they are expired/retired. On one hand, it displayed my career progresion throughout the years, showing that I was certified throughout all the different job roles I had. On the other hand, it also shows that I have achieved these certifications in the past and I am confident that given some time to prepare, I would have no issues passing the exams again. &lt;/p&gt;
+&lt;h2&gt;Collecting Has Its Own Problems&lt;/h2&gt;
+&lt;p&gt;That said, I do not want to give the impression that collecting is automatically better. An exam only tests what you can recall on a particular day, and it is entirely possible to cram, pass and forget most of it a few months later. A long list of acronyms after your name can be just as hollow as a seminar attendance record, and I have no doubt that there are collectors who are in it for the CV and nothing else.&lt;/p&gt;
+&lt;p&gt;I think the difference lies not in the number of certifications but in what you did to obtain them and what you do with them afterwards. If you are unsure which camp you belong to, a simple test is to ask yourself whether you could still pass the exam today without the renewal process, and whether you can think of anything from the past year that you learnt and actually used at work. If you can, then I would say it does not matter much whether you collected certifications or just renewed the same one. In the end, a certification is only a proxy for what you know, and both collecting and hugging can turn out to be equally empty if nothing changes in the way you work.&lt;/p&gt;</content><category term="articles"/><category term="Security"/></entry><entry><title>Diversity as a selection criteria</title><link href="https://limbenjamin.com/articles/diversity-as-a-selection-criteria.html" rel="alternate"/><published>2026-11-03T18:53:00+08:00</published><updated>2026-11-03T18:53:00+08:00</updated><author><name>Benjamin Lim</name></author><id>tag:limbenjamin.com,2026-11-03:/articles/diversity-as-a-selection-criteria.html</id><summary type="html">&lt;p&gt;In response to this trending YouTube video, &lt;a href="https://www.youtube.com/watch?v=svyh6VSHexs"&gt;Why Do Asians Do So Much Better Than Other Races in America?&lt;/a&gt;, I thought it would be good to pen down some of my thoughts. America celebrates diversity but we have no such concept here in Singapore. Are we missing out on something …&lt;/p&gt;</summary><content type="html">&lt;p&gt;In response to this trending YouTube video, &lt;a href="https://www.youtube.com/watch?v=svyh6VSHexs"&gt;Why Do Asians Do So Much Better Than Other Races in America?&lt;/a&gt;, I thought it would be good to pen down some of my thoughts. America celebrates diversity but we have no such concept here in Singapore. Are we missing out on something?   &lt;/p&gt;
 &lt;p&gt;I want to be clear about the target. I have no objection to a diverse class, team or workplace. My objection is to diversity as a selection criterion, and to the assumption that every institution should mirror the population. Those are different things, and most of the argument happens in the gap between them. &lt;/p&gt;
 &lt;h2&gt;The NBA's Selection Test&lt;/h2&gt;
 &lt;p&gt;The NBA has one of the cleanest selection processes of any institution I can think of. The test is the activity itself. You play basketball, in front of people whose jobs depend on winning, and your performance is visible to everyone. Nobody needs a committee to decide who deserves a roster spot.  &lt;/p&gt;
@@ -3778,159 +3788,4 @@ Crash Details:
 &lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="n"&gt;printf&lt;/span&gt;&lt;span class="p"&gt;(&lt;/span&gt;&lt;span class="s"&gt;&amp;quot;MBR Write Complete&lt;/span&gt;&lt;span class="se"&gt;\n&lt;/span&gt;&lt;span class="s"&gt;&amp;quot;&lt;/span&gt;&lt;span class="p"&gt;);&lt;/span&gt;
 &lt;span class="w"&gt;    &lt;/span&gt;&lt;span class="k"&gt;return&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="mi"&gt;0&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;
 &lt;span class="p"&gt;}&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;</content><category term="articles"/><category term="Security"/></entry><entry><title>FLARE-On 6 - Solve vv_max by hand</title><link href="https://limbenjamin.com/articles/flare-on-6-solve-vv-max-by-hand.html" rel="alternate"/><published>2019-10-03T21:01:00+08:00</published><updated>2019-10-03T21:01:00+08:00</updated><author><name>Benjamin Lim</name></author><id>tag:limbenjamin.com,2019-10-03:/articles/flare-on-6-solve-vv-max-by-hand.html</id><summary type="html">&lt;p&gt;After looking at the published solutions for FLARE-On 6, I realised that for challenge 11, vv_max, most people used a script to either reverse the AVX functions or to brute force it. My approach was different, I made use of memory breakpoints strategically placed at the address of the arrays …&lt;/p&gt;</summary><content type="html">&lt;p&gt;After looking at the published solutions for FLARE-On 6, I realised that for challenge 11, vv_max, most people used a script to either reverse the AVX functions or to brute force it. My approach was different, I made use of memory breakpoints strategically placed at the address of the arrays to find out which AVX function modified the array and manually reversed each function to arrive at the 32 character input. Most of the AVX functions tend to involve 1 dynamic variable and 1 static variable which is not affected by the input.  &lt;/p&gt;
-&lt;div class="highlight"&gt;&lt;table class="highlighttable"&gt;&lt;tr&gt;&lt;td class="linenos"&gt;&lt;div class="linenodiv"&gt;&lt;pre&gt;&lt;span class="normal"&gt; 1&lt;/span&gt;
-&lt;span class="normal"&gt; 2&lt;/span&gt;
-&lt;span class="normal"&gt; 3&lt;/span&gt;
-&lt;span class="normal"&gt; 4&lt;/span&gt;
-&lt;span class="normal"&gt; 5&lt;/span&gt;
-&lt;span class="normal"&gt; 6&lt;/span&gt;
-&lt;span class="normal"&gt; 7&lt;/span&gt;
-&lt;span class="normal"&gt; 8&lt;/span&gt;
-&lt;span class="normal"&gt; 9&lt;/span&gt;
-&lt;span class="normal"&gt;10&lt;/span&gt;
-&lt;span class="normal"&gt;11&lt;/span&gt;
-&lt;span class="normal"&gt;12&lt;/span&gt;
-&lt;span class="normal"&gt;13&lt;/span&gt;
-&lt;span class="normal"&gt;14&lt;/span&gt;
-&lt;span class="normal"&gt;15&lt;/span&gt;
-&lt;span class="normal"&gt;16&lt;/span&gt;
-&lt;span class="normal"&gt;17&lt;/span&gt;
-&lt;span class="normal"&gt;18&lt;/span&gt;
-&lt;span class="normal"&gt;19&lt;/span&gt;
-&lt;span class="normal"&gt;20&lt;/span&gt;
-&lt;span class="normal"&gt;21&lt;/span&gt;
-&lt;span class="normal"&gt;22&lt;/span&gt;
-&lt;span class="normal"&gt;23&lt;/span&gt;
-&lt;span class="normal"&gt;24&lt;/span&gt;
-&lt;span class="normal"&gt;25&lt;/span&gt;
-&lt;span class="normal"&gt;26&lt;/span&gt;
-&lt;span class="normal"&gt;27&lt;/span&gt;
-&lt;span class="normal"&gt;28&lt;/span&gt;
-&lt;span class="normal"&gt;29&lt;/span&gt;
-&lt;span class="normal"&gt;30&lt;/span&gt;
-&lt;span class="normal"&gt;31&lt;/span&gt;
-&lt;span class="normal"&gt;32&lt;/span&gt;
-&lt;span class="normal"&gt;33&lt;/span&gt;
-&lt;span class="normal"&gt;34&lt;/span&gt;
-&lt;span class="normal"&gt;35&lt;/span&gt;
-&lt;span class="normal"&gt;36&lt;/span&gt;
-&lt;span class="normal"&gt;37&lt;/span&gt;
-&lt;span class="normal"&gt;38&lt;/span&gt;
-&lt;span class="normal"&gt;39&lt;/span&gt;
-&lt;span class="normal"&gt;40&lt;/span&gt;
-&lt;span class="normal"&gt;41&lt;/span&gt;
-&lt;span class="normal"&gt;42&lt;/span&gt;
-&lt;span class="normal"&gt;43&lt;/span&gt;
-&lt;span class="normal"&gt;44&lt;/span&gt;
-&lt;span class="normal"&gt;45&lt;/span&gt;
-&lt;span class="normal"&gt;46&lt;/span&gt;
-&lt;span class="normal"&gt;47&lt;/span&gt;
-&lt;span class="normal"&gt;48&lt;/span&gt;
-&lt;span class="normal"&gt;49&lt;/span&gt;
-&lt;span class="normal"&gt;50&lt;/span&gt;
-&lt;span class="normal"&gt;51&lt;/span&gt;
-&lt;span class="normal"&gt;52&lt;/span&gt;
-&lt;span class="normal"&gt;53&lt;/span&gt;
-&lt;span class="normal"&gt;54&lt;/span&gt;
-&lt;span class="normal"&gt;55&lt;/span&gt;
-&lt;span class="normal"&gt;56&lt;/span&gt;
-&lt;span class="normal"&gt;57&lt;/span&gt;
-&lt;span class="normal"&gt;58&lt;/span&gt;
-&lt;span class="normal"&gt;59&lt;/span&gt;
-&lt;span class="normal"&gt;60&lt;/span&gt;
-&lt;span class="normal"&gt;61&lt;/span&gt;
-&lt;span class="normal"&gt;62&lt;/span&gt;
-&lt;span class="normal"&gt;63&lt;/span&gt;
-&lt;span class="normal"&gt;64&lt;/span&gt;
-&lt;span class="normal"&gt;65&lt;/span&gt;
-&lt;span class="normal"&gt;66&lt;/span&gt;
-&lt;span class="normal"&gt;67&lt;/span&gt;
-&lt;span class="normal"&gt;68&lt;/span&gt;
-&lt;span class="normal"&gt;69&lt;/span&gt;
-&lt;span class="normal"&gt;70&lt;/span&gt;
-&lt;span class="normal"&gt;71&lt;/span&gt;
-&lt;span class="normal"&gt;72&lt;/span&gt;
-&lt;span class="normal"&gt;73&lt;/span&gt;
-&lt;span class="normal"&gt;74&lt;/span&gt;
-&lt;span class="normal"&gt;75&lt;/span&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;&lt;td class="code"&gt;&lt;div&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;final_byte_arr =  70 70 B2 AC 01 D2 5E 61 0A A7 2A A8 00 00 00 00 08 1C 86 1A E8 45 C8 29 B2 F3 A1 1E 00 00 00 00
-vpshufb_static = 02 01 00 06 05 04 0A 09 08 0E 0D 0C FF FF FF FF 02 01 00 06 05 04 0A 09 08 0E 0D 0C FF FF FF FF
-vpmaddwd_static = 00 10 01 00 00 10 01 00 00 10 01 00 00 10 01 00 00 10 01 00 00 10 01 00 00 10 01 00 00 10 01 00
-vpmaddubsw_static = 40 01 40 01 40 01 40 01 40 01 40 01 40 01 40 01 40 01 40 01 40 01 40 01 40 01 40 01 40 01 40 01
-vpshufb_static2 = 00 10 13 04 BF BF B9 B9 00 00 00 00 00 00 00 00 00 10 13 04 BF BF B9 B9 00 00 00 00 00 00 00 00
-vpand_static = 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F 2F
-
-# The complete equation is as follows:
-final_byte_arr = vpshufb(vpmaddwd(vpmaddubsw(vpaddb(input, intermediate_byte_arr), vpmaddubsw_static), vpmaddwd_static), vpshufb_static)
-intermediate_byte_arr = vpshufb(vpand(vpsrld(input, 0x4), vpand_static), vpshufb_static2)
-
-
-# Tracing backwards from final byte array
-
-# Reverse vpshufb (Shift position of bytes based on index in mask)
-IND 0  1  2  3  4  5  6  7  8  9  A  B  C  D  E  F  0  1  2  3  4  5  6  7  8  9  A  B  C  D  E  F
-MAS 02 01 00 06 05 04 0A 09 08 0E 0D 0C FF FF FF FF 02 01 00 06 05 04 0A 09 08 0E 0D 0C FF FF FF FF
-DES 70 70 B2 AC 01 D2 5E 61 0A A7 2A A8 00 00 00 00 08 1C 86 1A E8 45 C8 29 B2 F3 A1 1E 00 00 00 00
-SRC B2 70 70 00 D2 01 AC 00 0A 61 5E 00 A8 2A A7 00 86 1C 08 00 45 E8 1A 00 B2 29 C8 00 1E A1 F3 00
-
-# Reverse vpmaddwd (This function is rather hard to invert, I eyeballed the position of each nibble based on patterns)
-IND 0  1  2  3  4  5  6  7  8  9  A  B  C  D  E  F  0  1  2  3  4  5  6  7  8  9  A  B  C  D  E  F
-DES B2 70 70 00 D2 01 AC 00 0A 61 5E 00 A8 2A A7 00 86 1C 08 00 45 E8 1A 00 B2 29 C8 00 1E A1 F3 00
-SRC 07 07 B2 00 C0 0A D2 01 E6 05 0A 01 72 0A A8 0A 81 00 86 0C AE 01 45 08 82 0C B2 09 3A 0F 1E 01
-
-# Reverse vpmaddubsw (Just Math. 40x + 1y)
-IND 0  1  2  3  4  5  6  7  8  9  A  B  C  D  E  F  0  1  2  3  4  5  6  7  8  9  A  B  C  D  E  F
-MAS 40 01 40 01 40 01 40 01 40 01 40 01 40 01 40 01 40 01 40 01 40 01 40 01 40 01 40 01 40 01 40 01
-DES 07 07 B2 00 C0 0A D2 01 E6 05 0A 01 72 0A A8 0A 81 00 86 0C AE 01 45 08 82 0C B2 09 3A 0F 1E 01
-SRC 1C 07 02 32 2B 00 07 12 17 26 04 0A 29 32 2A 28 02 01 32 06 06 2E 21 05 32 02 26 32 3C 3A 04 1E
-
-707 (40 x 1C) + (01 x 7)
-0b2 (40 x 2) + (01 x 32)
-ac0 (40 x 2b) + (01 x 0)
-1d2 (40 x 7) + (01 x 12)
-5e6 (40 x 17) + (01 x 26)
-10a (40 x 4) + (01 x a)
-a72 (40 x 29) + (01 x 32)
-aa8 (40 x 2a) + (01 x 28)
-081 (40 x 2) + (01 x 1)
-c86 (40 x 32) + (01 x 6)
-1ae (40 x 6) + (01 x 2e)
-845 (40 x 21) + (01 x 5)
-c82 (40 x 32) + (01 x 2)
-9b2 (40 x 26) + (01 x 32)
-f3a (40 x 3c) + (01 x 3a)
-11e (40 x 4) + (01 x 1e)
-
-# At this point, we have
-vpaddb(input, intermediate_byte_arr) = 1C 07 02 32 2B 00 07 12 17 26 04 0A 29 32 2A 28 02 01 32 06 06 2E 21 05 32 02 26 32 3C 3A 04 1E
-
-# It gets a bit tricky to reverse past this point because the 32 character input is eventually used in both inputs to the vpaddb function.
-# However, for all remaining functions, a change in input at position X will only result in a change in output at position X. 
-# Hence, we can use a state table.
-
-# vpaddb state table
-# Note that the symbols and numbers have some overlap in output bytes. 
-A  B  C  D  E  F  G  H  I  J  K  L  M  N  O  P  Q  R  S  T  U  V  W  X  Y  Z  
-00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F 10 11 12 13 14 15 16 17 18 19 
-a  b  c  d  e  f  g  h  i  j  k  l  m  n  o  p  q  r  s  t  u  v  w  x  y  z  
-1A 1B 1C 1D 1E 1F 20 21 22 23 24 25 26 27 28 29 2A 2B 2C 2D 2E 2F 30 31 32 33
-~  #  $  %  &amp;amp;  &amp;#39;  (  )  *  +  ,  -  .  /  0  1  2  3  4  5  6  7  8  9  :  ;  &amp;lt;  =  &amp;gt;  ?  
-37 36 37 38 39 3A 3B 3C 3D 3E 3F 40 41 3F 34 35 36 37 38 39 3A 3B 3C 3D 3E 3F 40 41 42 43  
-
-# The final answer is alphanumeric.
-DST 1C 07 02 32 2B 00 07 12 17 26 04 0A 29 32 2A 28 02 01 32 06 06 2E 21 05 32 02 26 32 3C 3A 04 1E
-SRC c  H  C  y  r  A  H  S  X  m  E  K  p  y  q  o  C  B  y  G  G  u  h  F  y  C  m  y  8  6  E  e
-cHCyrAHSXmEKpyqoCByGGuhFyCmy86Ee
-
-
-
-vv_max.exe FLARE2019 cHCyrAHSXmEKpyqoCByGGuhFyCmy86Ee
-
-That is correct!
-Flag: AVX2_VM_M4K3S_BASE64_C0MPL1C4T3D@flare-on.com
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;
-
-&lt;p&gt;The graphic below demonstrates the eyeballing process for vpmaddwd to retrieve the reversed value. To be doubly sure that I did not make a mistake for any of the manually reversed byte arrays, I modified the value in memory and stepped through the function to confirm that the value returned is correct.  &lt;/p&gt;
-&lt;p&gt;&lt;img alt="eyeballing the values" src="//limbenjamin.com/media/flareon6.png"&gt;&lt;/p&gt;
-&lt;p&gt;Bonus:  &lt;/p&gt;
-&lt;p&gt;&lt;img alt="eyeballing the values" src="//limbenjamin.com/media/flareon.jpg"&gt;&lt;/p&gt;</content><category term="articles"/><category term="Security"/></entry></feed>
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;</content><category term="articles"/><category term="Security"/></entry></feed>
